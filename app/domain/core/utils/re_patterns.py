@@ -1,0 +1,5 @@
+DATE_RE = r"(\d{1,2})\s*([А-Яа-яЁё]+)"
+TEACHER_PATTERN = r"[А-ЯЁ][а-яё]+ [А-ЯЁ]\.?[ \t]*[А-ЯЁ]\.?"
+TIME_PATTERN = r"^\d{1,2}[\.:]\d{2}$"
+SUBGROUP_PATTERN = r"^\d+ ?подг(руппа|р\.)?$"
+DISTANT_PATTERN = r"д\s*и\s*с\s*т\s*а\s*н\s*т"
